@@ -1,0 +1,5 @@
+schema_version = 1
+seed = 42
+minimum_threshold_kwh = 0.1
+calibration_quantile = 0.99
+minimum_calibration_samples = 30
