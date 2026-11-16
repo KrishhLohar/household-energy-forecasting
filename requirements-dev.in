@@ -1,0 +1,6 @@
+-r requirements.in
+pip-tools
+pytest
+ruff
+mypy
+pip-audit
